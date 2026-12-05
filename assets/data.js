@@ -164,7 +164,7 @@ window.SITE = {
     {
       slug: "LeshaBro", name: "Леша", hug: "Лешу", relation: "Брат, братан, братишка",
       hue: 300, theme: "neon", accent: "#e879f9", accent2: "#818cf8",
-      photo: "assets/img/people/LeshaBro.jpeg",
+      photo: "assets/img/people/LeshaBro.jpg",
       quote: "Я реально помню тебя ВО-О-О-О-О-ОТ 🤏 ТАКОЙ!!!",
       greeting: [
         "Наблюдать за твоим взрослением, принимать в нем активное участие и быть рядом во что бы то ни стало - это счастье, которое я ни на что никогда не променяю!🥹🤗💜",
